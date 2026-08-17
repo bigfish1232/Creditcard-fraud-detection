@@ -92,16 +92,6 @@ quais mais pesam na decisão do modelo.
 
 ---
 
-## 💰 Impacto financeiro (estimado)
-
-Considerando um custo hipotético de R$X por fraude não detectada e R$Y por
-falso positivo (atrito/suporte ao cliente), o modelo RF+SMOTE representaria
-uma redução estimada de Z% no custo total de erros comparado ao baseline
-sem tratamento de desbalanceamento. _(valores ilustrativos — dados de custo
-real não disponíveis publicamente)_
-
----
-
 ## ⚠️ Limitações
 
 - Dataset já vem limpo e features anonimizadas via PCA — dado real de
