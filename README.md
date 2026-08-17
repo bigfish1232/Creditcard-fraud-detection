@@ -80,6 +80,9 @@ LR + SMOTE isoladamente gerou.
 
 ---
 
+Data leakage control: o conjunto de teste foi separado antes da aplicação do SMOTE, e o SMOTE foi aplicado exclusivamente aos dados de treinamento. O conjunto de teste permaneceu com sua distribuição original para avaliação final.
+---
+
 ## 🔑 Principais variáveis (Feature Importance)
 
 As features mais relevantes segundo o Random Forest foram **V14, V12, V4,
